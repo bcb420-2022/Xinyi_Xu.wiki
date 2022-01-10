@@ -9,7 +9,7 @@ Welcome to the Xinyi_Xu wiki!
 ## Important Course Submissions
 **Journals (by Friday April 8, 2022):**
 1. [Account Setup](https://github.com/bcb420-2022/Xinyi_Xu/wiki/1.---Account-Sepup)
-2. Docker Setup
+2. [Docker Setup](https://github.com/bcb420-2022/Xinyi_Xu/wiki/1.---Docker-Sepup-)
 
  
 **Assignment 1 (by Tuesday February 22, 2022):**
