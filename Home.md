@@ -25,3 +25,6 @@ Essential pages and reminders of the course
 -----------
 **Course important dates:** [syllabus](https://q.utoronto.ca/courses/248455/assignments/syllabus)
 
+References
+-----------
+1. [Markdown](https://en.wikipedia.org/wiki/Markdown#Markdown_Extra)
