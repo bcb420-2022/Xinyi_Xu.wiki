@@ -1,0 +1,27 @@
+Xinyi Xu's Homepage
+=======
+Welcome to the Xinyi_Xu wiki!
+
+### Ways to contact me
+**By email:** tiffanyandjojo.xu@mail.utoronto.ca
+
+
+# Important Course Submissions #
+**Journals (by Friday April 8, 2022):**
+1. Account Setup
+2. Docker Setup
+
+ 
+**Assignment 1 (by Tuesday February 22, 2022):**
+
+**Assignment 2 (by Tuesday March 15, 2022):**
+
+**Assignment 3 (by Tuesday April 5, 2022):**
+
+
+
+
+Essential pages and reminders of the course
+-----------
+**Course important dates:** [syllabus](https://q.utoronto.ca/courses/248455/assignments/syllabus)
+
