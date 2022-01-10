@@ -6,7 +6,7 @@ Welcome to the Xinyi_Xu wiki!
 **By email:** tiffanyandjojo.xu@mail.utoronto.ca
 
 
-# Important Course Submissions #
+## Important Course Submissions
 **Journals (by Friday April 8, 2022):**
 1. Account Setup
 2. Docker Setup
