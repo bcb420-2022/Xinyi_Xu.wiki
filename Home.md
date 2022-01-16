@@ -12,6 +12,7 @@ Welcome to the Xinyi_Xu wiki!
 2. [Docker Setup](https://github.com/bcb420-2022/Xinyi_Xu/wiki/2.-Docker-Sepup)
 3. [Basic Course Prep](https://github.com/bcb420-2022/Xinyi_Xu/wiki/3.---Basic-Course-Prep-)
 4. [R Basics](https://github.com/bcb420-2022/Xinyi_Xu/wiki/4.---R-Basics)
+5. [Bioinformatics Basics](https://github.com/bcb420-2022/Xinyi_Xu/wiki/5.--Bioinformatics-Basics-)
 
  
 **Assignment 1 (by Tuesday February 22, 2022):**
