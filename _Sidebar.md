@@ -1,0 +1,1 @@
+Note: The whole setup of the home page and the journal page used the reference: http://steipe.biochemistry.utoronto.ca/abc/students/index.php/User:Xinyi_Xu which was created by me for BCH441 last year. 
