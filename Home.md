@@ -32,3 +32,5 @@ References
 -----------
 1. [Markdown](https://en.wikipedia.org/wiki/Markdown#Markdown_Extra): https://en.wikipedia.org/wiki/Markdown#Markdown_Extra
 2. http://steipe.biochemistry.utoronto.ca/abc/students/index.php/User:Xinyi_Xu
+3. https://docs.github.com/en/communities/documenting-your-project-with-wikis/creating-a-footer-or-sidebar-for-your-wiki
+4. https://stackoverflow.com/questions/41375023/how-to-increase-the-width-of-the-horizontal-line-using-markdown-git-hub
