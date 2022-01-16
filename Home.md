@@ -30,5 +30,5 @@ Essential pages and reminders of the course
 
 References
 -----------
-1. [Markdown](https://en.wikipedia.org/wiki/Markdown#Markdown_Extra)https://en.wikipedia.org/wiki/Markdown#Markdown_Extra
+1. [Markdown](https://en.wikipedia.org/wiki/Markdown#Markdown_Extra) https://en.wikipedia.org/wiki/Markdown#Markdown_Extra
 2. http://steipe.biochemistry.utoronto.ca/abc/students/index.php/User:Xinyi_Xu
