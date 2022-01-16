@@ -31,6 +31,6 @@ Essential pages and reminders of the course
 References
 -----------
 1. [Markdown](https://en.wikipedia.org/wiki/Markdown#Markdown_Extra): https://en.wikipedia.org/wiki/Markdown#Markdown_Extra
-2. http://steipe.biochemistry.utoronto.ca/abc/students/index.php/User:Xinyi_Xu
-3. https://docs.github.com/en/communities/documenting-your-project-with-wikis/creating-a-footer-or-sidebar-for-your-wiki
-4. https://stackoverflow.com/questions/41375023/how-to-increase-the-width-of-the-horizontal-line-using-markdown-git-hub
+2. [Wiki author: Xu Xinyi](http://steipe.biochemistry.utoronto.ca/abc/students/index.php/User:Xinyi_Xu): http://steipe.biochemistry.utoronto.ca/abc/students/index.php/User:Xinyi_Xu
+3. [Creating a footer or sidebar for your wiki](https://docs.github.com/en/communities/documenting-your-project-with-wikis/creating-a-footer-or-sidebar-for-your-wiki): https://docs.github.com/en/communities/documenting-your-project-with-wikis/creating-a-footer-or-sidebar-for-your-wiki
+4. [How to increase the width of the horizontal line using markdown git hub, author Philipp](https://stackoverflow.com/questions/41375023/how-to-increase-the-width-of-the-horizontal-line-using-markdown-git-hub): https://stackoverflow.com/questions/41375023/how-to-increase-the-width-of-the-horizontal-line-using-markdown-git-hub
