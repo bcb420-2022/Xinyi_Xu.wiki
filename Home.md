@@ -15,7 +15,7 @@ Welcome to the Xinyi_Xu wiki!
 5. [Bioinformatics Basics](https://github.com/bcb420-2022/Xinyi_Xu/wiki/5.--Bioinformatics-Basics-)
 
  
-**Assignment 1 (by Tuesday February 22, 2022):**
+**Assignment 1 (by Tuesday February 15, 2022):**
 
 **Assignment 2 (by Tuesday March 15, 2022):**
 
