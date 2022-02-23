@@ -19,6 +19,10 @@ Welcome to the Xinyi_Xu wiki!
  
 **Assignment 1 (by Tuesday February 15, 2022):**
 
+The Assignment 1 [html](https://github.com/bcb420-2022/Xinyi_Xu/blob/main/A1.nb.html)
+
+The Assignment 1 [rmd](https://github.com/bcb420-2022/Xinyi_Xu/blob/main/A1.Rmd)
+
 **Assignment 2 (by Tuesday March 15, 2022):**
 
 **Assignment 3 (by Tuesday April 5, 2022):**
