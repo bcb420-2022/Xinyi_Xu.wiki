@@ -17,7 +17,7 @@ Welcome to the Xinyi_Xu wiki!
 7. [Processing Data Assignment 1](https://github.com/bcb420-2022/Xinyi_Xu/wiki/7.--Processing-Data)
 8. [Annotation sources](https://github.com/bcb420-2022/Xinyi_Xu/wiki/8.-Annotation-sources)
 9. [G:Profiler](https://github.com/bcb420-2022/Xinyi_Xu/wiki/9.-G:Profiler)
-10. [Differential Gene expression and Preliminary ORA]()
+10. [Differential Gene expression and Preliminary ORA](https://github.com/bcb420-2022/Xinyi_Xu/wiki/10.-Differential-Gene-expression-and-Preliminary-ORA)
 
  
 **Assignment 1 (by Tuesday February 15, 2022):**
