@@ -19,7 +19,7 @@ Welcome to the Xinyi_Xu wiki!
 9. [G:Profiler](https://github.com/bcb420-2022/Xinyi_Xu/wiki/9.-G:Profiler)
 10. [Differential Gene expression and Preliminary ORA (Assignment 2)](https://github.com/bcb420-2022/Xinyi_Xu/wiki/10.-Differential-Gene-expression-and-Preliminary-ORA)
 11. [GSEA](https://github.com/bcb420-2022/Xinyi_Xu/wiki/11.-GSEA)
-12. [Data set Pathway and Network Analysis (Assignment 3)](https://github.com/bcb420-2022/Xinyi_Xu/wiki/12.-Data-set-Pathway-and-Network-Analysis-(Assignment-3))
+12. [Data set Pathway and Network Analysis (Assignment 3)](https://github.com/bcb420-2022/Xinyi_Xu/wiki/12.-Data-set-Pathway-and-Network-Analysis)
 
  
 **Assignment 1 (by Tuesday February 15, 2022):**
