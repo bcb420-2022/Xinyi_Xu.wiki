@@ -37,6 +37,10 @@ The Assignment 2 [rmd](https://github.com/bcb420-2022/Xinyi_Xu/blob/main/A2_Xiny
 
 **Assignment 3 (by Tuesday April 5, 2022):**
 
+The Assignment 3 [html](https://github.com/bcb420-2022/Xinyi_Xu/blob/main/A3_XinyiXu.html)
+
+The Assignment 3 [rmd](https://github.com/bcb420-2022/Xinyi_Xu/blob/main/A3_XinyiXu.Rmd)
+
 
 
 
