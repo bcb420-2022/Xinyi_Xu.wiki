@@ -15,10 +15,10 @@ Welcome to the Xinyi_Xu wiki!
 5. [Bioinformatics Basics](https://github.com/bcb420-2022/Xinyi_Xu/wiki/5.--Bioinformatics-Basics)
 6. [Finding Data Set (Assignment 1)](https://github.com/bcb420-2022/Xinyi_Xu/wiki/6.---Finding-Data-Set)
 7. [Processing Data (Assignment 1)](https://github.com/bcb420-2022/Xinyi_Xu/wiki/7.--Processing-Data)
-8. [Annotation sources](https://github.com/bcb420-2022/Xinyi_Xu/wiki/8.-Annotation-sources)
-9. [G:Profiler](https://github.com/bcb420-2022/Xinyi_Xu/wiki/9.-G:Profiler)
+8. [Annotation sources (Homework 1)](https://github.com/bcb420-2022/Xinyi_Xu/wiki/8.-Annotation-sources)
+9. [G:Profiler (Homework 2)](https://github.com/bcb420-2022/Xinyi_Xu/wiki/9.-G:Profiler)
 10. [Differential Gene expression and Preliminary ORA (Assignment 2)](https://github.com/bcb420-2022/Xinyi_Xu/wiki/10.-Differential-Gene-expression-and-Preliminary-ORA)
-11. [GSEA](https://github.com/bcb420-2022/Xinyi_Xu/wiki/11.-GSEA)
+11. [GSEA (Homework 3)](https://github.com/bcb420-2022/Xinyi_Xu/wiki/11.-GSEA)
 12. [Data set Pathway and Network Analysis (Assignment 3)](https://github.com/bcb420-2022/Xinyi_Xu/wiki/12.-Data-set-Pathway-and-Network-Analysis)
 13. [Insights!](https://github.com/bcb420-2022/Xinyi_Xu/wiki/13.-Insights!)
 
